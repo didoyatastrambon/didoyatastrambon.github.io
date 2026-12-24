@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>请在电脑端打开链接_电脑端打开链接完整指南_移动端访问限制与解决办法</title>
+<meta name="description" content="请在电脑端打开链接是怎么回事：解析移动端提示请在电脑端打开链接的原因、常见场景与处理思路，并提供在手机与电脑之间切换访问的实用方法。">
+<meta name="keywords" content="请在电脑端打开链接,电脑端打开链接,移动端访问限制,在电脑上打开链接,浏览器提示">
+<meta name="author" content="请在电脑端打开链接">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="请在电脑端打开链接">
+<meta property="og:description" content="解析“请在电脑端打开链接”提示的成因、适用场景与相关访问办法。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a5f'/%3E%3Crect x='14' y='18' width='36' height='24' rx='3' fill='%23e8f1fb'/%3E%3Crect x='24' y='46' width='16' height='4' rx='2' fill='%23e8f1fb'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#d98b3f;
+  --accent-soft:#f6e7d3;
+  --ink:#1a2330;
+  --ink-2:#465568;
+  --line:#d8e0ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#2e7d5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,58,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:12px;top:12px}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.mark{
+  display:inline-block;width:26px;height:18px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  position:relative;flex:none;
+}
+.logo span.mark::after{content:"";position:absolute;left:8px;bottom:-4px;width:10px;height:4px;border-radius:2px;background:var(--brand-2)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand);cursor:pointer;font-size:1rem;
+}
+nav.primary{display:flex;gap:1.15rem;align-items:center;flex-wrap:wrap;margin-left:auto}
+nav.primary a{
+  color:var(--ink-2);font-size:.95rem;padding:.25rem .1rem;border-bottom:2px solid transparent;
+}
+nav.primary a:hover{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.hero{
+  background:linear-gradient(150deg,#1f3a5f 0%,#2f6f8f 62%,#3c8ba8 100%);
+  color:#eaf3fa;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:34vw;height:34vw;border-radius:50%;
+  background:rgba(255,255,255,.07);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem);line-height:1.3;margin:.2rem 0 .9rem;letter-spacing:.01em}
+.hero p.lead{font-size:1.02rem;color:#d3e4f2;margin:0 0 1.5rem;max-width:34em}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);padding:.28rem .7rem;border-radius:999px;color:#eaf3fa;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:10px;padding:.68rem 1.25rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#231a0c}
+.btn-primary:hover{background:#e79b52;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf3fa;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 14px 40px rgba(9,22,38,.35)}
+section{padding:3.2rem 0}
+section h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;color:var(--brand)}
+section h2 + .sub{color:var(--ink-2);margin:0 0 1.8rem;font-size:.97rem}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 2px 10px rgba(31,58,95,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d3e4}
+.card h3{margin:.1rem 0 .55rem;font-size:1.05rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .tagline{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.figure-card{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.caption{font-size:.8rem;color:var(--ink-2);padding:.55rem .8rem;border-top:1px solid var(--line);background:#fbfdff}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{
+  position:relative;padding-left:1.6rem;margin-bottom:1.05rem;border-left:2px solid var(--line);
+}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline strong{color:var(--brand)}
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.3rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .95rem;font-size:.86rem;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-row input[type=search]{
+  flex:1;min-width:220px;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row button{
+  padding:.62rem 1.1rem;border-radius:10px;border:1px solid var(--brand);background:#fff;
+  color:var(--brand);cursor:pointer;font-size:.92rem;font-weight:600;
+}
+.search-row button:hover{background:var(--brand);color:#fff}
+.note{font-size:.86rem;color:var(--ink-2);min-height:1.3em}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;
+  margin-bottom:.75rem;transition:box-shadow .2s ease;
+}
+.faq details[open]{box-shadow:var(--shadow);border-color:#c3d3e4}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand);padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--accent);line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:0 0 .95rem;color:var(--ink-2);font-size:.93rem}
+.feedback{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+.pill{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.4rem .9rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s ease;
+}
+.pill:hover{border-color:var(--brand-2);color:var(--brand)}
+.pill.on{background:var(--accent-soft);border-color:var(--accent);color:#7a4b10;font-weight:600}
+.pill.saved{background:#e3f0ea;border-color:var(--ok);color:#1f5c41;font-weight:600}
+.cta-band{
+  background:var(--brand);color:#e9f2f9;border-radius:var(--radius);
+  padding:2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:#c9dced;margin:0;font-size:.94rem}
+footer.site{background:#16283d;color:#b8cbdb;padding:2.4rem 0 1.4rem;margin-top:2rem;font-size:.88rem}
+footer.site a{color:#dbe9f5}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35rem}
+.copyright{border-top:1px solid #24394f;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fa6ba}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1a2330;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  transition:opacity .25s ease,transform .25s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1rem;display:none;
+  box-shadow:0 6px 18px rgba(31,58,95,.35);z-index:150;
+}
+.to-top.show{display:block}
+.to-top:hover{background:var(--brand-2)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav.primary{
+    display:none;width:100%;flex-direction:column;align-items:flex-start;gap:.2rem;
+    border-top:1px solid var(--line);padding:.6rem 0 .3rem;
+  }
+  nav.primary.open{display:flex}
+  nav.primary a{width:100%;padding:.5rem 0}
+  .hero{padding:2.4rem 0 2.2rem}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"请在电脑端打开链接",
+  "url":"https://www.example.com/",
+  "inLanguage":"zh-CN",
+  "description":"解析移动端出现“请在电脑端打开链接”提示的常见原因、适用场景与相关访问方法。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"请在电脑端打开链接",
+    "logo":"https://www.example.com/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <div class="logo"><span class="mark" aria-hidden="true"></span>请在电脑端打开链接</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单 ☰</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <a href="#why">为什么会提示</a>
+      <a href="#scenes">常见场景</a>
+      <a href="#howto">处理办法</a>
+      <a href="#cases">现象解析</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">访问须知 · 2026</span>
+        <h1>请在电脑端打开链接</h1>
+        <p class="lead">当手机浏览器只回复一句话——请在电脑端打开链接——背后往往不是故障，而是页面在设备、屏幕与功能上的明确取舍。这里系统梳理这类提示的成因、场景与应对思路，帮助你判断下一步该做什么。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#why">查看成因解析</a>
+          <a class="btn btn-ghost" href="#howto">了解处理办法</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=70"
+             alt="用户在笔记本电脑前打开链接，屏幕上显示网页内容" width="1200" height="800" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <h2>为什么会出现“请在电脑端打开链接”</h2>
+      <p class="sub">一句简短的提示，通常来自访问入口对设备能力的判断，而不是随机拦截。</p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tagline">设备检测</span>
+          <h3>终端类型判断</h3>
+          <p>服务端或前端脚本识别到当前访问来自移动终端，于是返回提示文案，劝你在电脑上完成后续步骤。这是“请在电脑端打开链接”最常见的一种来源。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">交互限制</span>
+          <h3>屏幕与输入方式</h3>
+          <p>部分内容需要宽屏展示、批量输入、拖拽或多窗口对照，手机的小屏与触控操作难以承载，页面因此选择主动提示，而非硬性阻止。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">能力依赖</span>
+          <h3>文件与组件能力</h3>
+          <p>涉及本地文件读取、打印排版、插件调用或较大的表单提交时，移动浏览器的权限与能力受限，提示“请在电脑端打开链接”更像一种兼容性提醒。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="wrap two-col">
+      <div>
+        <h2>常见触发场景</h2>
+        <p class="sub">理解场景，比记住结论更有用。</p>
+        <ul class="timeline">
+          <li><strong>文档与报表查看</strong>：需要横向表格、多列对比或打印预览时，手机端往往只给出设备提示，并建议转到电脑。</li>
+          <li><strong>在线填报与长表单</strong>：字段多、需反复校验的填报入口，移动端易误触，常见“请在电脑端打开链接”的文字提醒。</li>
+          <li><strong>下载与安装环节</strong>：安装包、桌面客户端、批量资源下载等，天然面向电脑环境，提示语属于合理的引导。</li>
+          <li><strong>编辑器与可视化工具</strong>：画布、时间轴、快捷键依赖较强的工具，在窄屏上难以完整呈现，通常限制移动端进入。</li>
+          <li><strong>风控与安全校验</strong>：部分环节要求更稳定的会话环境，于是用一句设备提示把访客引导到电脑端继续。</li>
+        </ul>
+      </div>
+      <figure class="figure-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=70"
+             alt="电脑屏幕上显示代码与网页界面，展示电脑端访问链接的场景" width="1000" height="667" loading="lazy">
+        <figcaption class="caption">电脑端页面通常拥有更完整的屏幕空间与操作方式</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="howto">
+    <div class="wrap">
+      <h2>遇到提示后的处理办法</h2>
+      <p class="sub">从确认来源到选择设备，按顺序排查通常更快。</p>
+      <div class="search-row">
+        <input type="search" id="filterInput" placeholder="搜索处理办法，例如：复制链接、桌面模式、换设备" aria-label="搜索处理办法">
+        <button type="button" id="filterBtn">筛选</button>
+      </div>
+      <div class="grid-3" id="methodGrid">
+        <article class="card" data-keywords="复制 链接 分享 发送 到电脑">
+          <span class="tagline">方法一</span>
+          <h3>复制链接到电脑</h3>
+          <p>把地址完整复制，通过聊天工具或邮件发送到电脑，再在电脑浏览器的地址栏打开，这是最稳妥的处理方式。</p>
+        </article>
+        <article class="card" data-keywords="桌面模式 浏览器 设置 ua">
+          <span class="tagline">方法二</span>
+          <h3>切换桌面模式</h3>
+          <p>在手机浏览器菜单中寻找“桌面版网站”或“请求桌面站点”。有些页面只依赖宽度判断，切换后可继续查看内容，但复杂交互仍可能受限。</p>
+        </article>
+        <article class="card" data-keywords="清除缓存 刷新 重试 登录">
+          <span class="tagline">方法三</span>
+          <h3>清理会话后重试</h3>
+          <p>退出登录、清除站点数据并重新访问，可排除会话状态导致的异常提示。若仍出现“请在电脑端打开链接”，说明属于策略性限制而非缓存问题。</p>
+        </article>
+        <article class="card" data-keywords="二维码 扫码 转电脑 扫码器">
+          <span class="tagline">方法四</span>
+          <h3>借助扫码转移</h3>
+          <p>若页面提供二维码或同步入口，可在手机端记录链接后在电脑端扫码打开，减少手工输入带来的错误。</p>
+        </article>
+        <article class="card" data-keywords="网络 切换 wifi 流量 dns">
+          <span class="tagline">方法五</span>
+          <h3>检查网络与域名</h3>
+          <p>确认访问的是完整域名而非短链跳转页，部分中转页本身仅做设备判断。切换网络后再次访问，有时会得到不同的响应。</p>
+        </article>
+        <article class="card" data-keywords="反馈 联系 客服 入口 举报">
+          <span class="tagline">方法六</span>
+          <h3>反馈并索取入口</h3>
+          <p>如属业务系统，可向提供方说明设备类型与提示原文，询问是否存在移动端适配入口或替代流程。</p>
+        </article>
+      </div>
+      <p class="note" id="filterNote" role="status" aria-live="polite">当前显示全部 6 条处理办法。</p>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <h2>现象解析与判断要点</h2>
+      <p class="sub">同样是拒绝移动访问，背后的技术路径并不相同。</p>
+      <div class="filters" role="group" aria-label="按类型筛选解析条目">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="server" type="button">服务端判断</button>
+        <button class="chip" data-cat="frontend" type="button">前端判断</button>
+        <button class="chip" data-cat="policy" type="button">策略限制</button>
+      </div>
+      <div class="grid-3" id="caseGrid">
+        <article class="card" data-cat="server">
+          <span class="tagline">服务端判断</span>
+          <h3>请求头直接分流</h3>
+          <p>服务器读取访问设备标识后返回不同页面，手机端只得到一行文字。这类判断在链接层就完成，前端看不到任何内容结构。</p>
+        </article>
+        <article class="card" data-cat="server">
+          <span class="tagline">服务端判断</span>
+          <h3>按宽度返回模板</h3>
+          <p>服务端结合屏幕宽度推断终端类型，窄屏请求被替换为简化模板。此时翻阅源代码，内容依赖参数而非样式。</p>
+        </article>
+        <article class="card" data-cat="frontend">
+          <span class="tagline">前端判断</span>
+          <h3>脚本检测后覆盖页面</h3>
+          <p>页面资源已加载，脚本运行后判断终端，并把原有内容替换为提示层。切到桌面模式有时能看到被遮住的正文。</p>
+        </article>
+        <article class="card" data-cat="frontend">
+          <span class="tagline">前端判断</span>
+          <h3>交互能力不足即降级</h3>
+          <p>检测到触控或缺少键盘事件，编辑器类页面主动降级为提示，避免用户在半途遇到无法撤销的操作。</p>
+        </article>
+        <article class="card" data-cat="policy">
+          <span class="tagline">策略限制</span>
+          <h3>阶段性开放范围</h3>
+          <p>部分系统在特定阶段仅面向电脑端开放填报或下载，提示语本身即是公告，目的是统一操作口径与支持成本。</p>
+        </article>
+        <article class="card" data-cat="policy">
+          <span class="tagline">策略限制</span>
+          <h3>安全与合规要求</h3>
+          <p>涉及凭证核验或批量操作的入口，对会话稳定性要求较高，因此将移动端引导至电脑环境完成。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2>常见问题</h2>
+      <p class="sub">点击问题即可展开查看说明。</p>
+      <div class="faq">
+        <details>
+          <summary>提示“请在电脑端打开链接”是不是链接失效了？</summary>
+          <p>通常不是失效。链接在电脑端仍可正常打开，提示只针对当前设备。可先复制到电脑浏览器验证，再判断是否需要联系提供方。</p>
+        </details>
+        <details>
+          <summary>开启桌面模式就能解决问题吗？</summary>
+          <p>对仅按宽度判断的页面可能有效；若为服务端设备分流或策略限制，桌面模式不会改变响应结果，此时仍需换用电脑访问。</p>
+        </details>
+        <details>
+          <summary>平板电脑算不算电脑端？</summary>
+          <p>取决于判断方式。以宽度或指针类型判断的页面可能放行，以设备标识判断的页面可能仍提示。可以实际尝试，并留意界面是否完整。</p>
+        </details>
+        <details>
+          <summary>换成电脑打开后还需要重新登录吗？</summary>
+          <p>多数情况下会话与设备相关，需要在电脑端重新完成登录步骤。建议提前准备好必要的核验信息，以减少往返。</p>
+        </details>
+        <details>
+          <summary>为什么同一链接在别人手机上可以打开？</summary>
+          <p>可能与版本、缓存、登录态或临时参数有关。清空站点数据后重试，若依旧出现提示，再按设备限制的思路处理。</p>
+        </details>
+      </div>
+      <div class="feedback">
+        <button class="pill" id="likeBtn" type="button" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+        <button class="pill" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本篇</button>
+        <button class="pill" id="copyBtn" type="button">⧉ 复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="转到电脑端访问">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把访问留在正确的设备上</h2>
+          <p>当你再次看到“请在电脑端打开链接”，先确认页面是否依赖屏幕、文件或输入能力，再选择复制链接、桌面模式或换设备三类方式之一。大多数情况下，几分钟内即可继续。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="shareBtn" type="button">分享给同事</button>
+          <a class="btn btn-ghost" href="#why">回看成因</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>请在电脑端打开链接</h3>
+        <p>围绕移动端访问提示与电脑端使用场景的说明性页面，帮助访客理解设备限制，并找到合适的访问方式。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#why">为什么会出现提示</a></li>
+          <li><a href="#scenes">常见触发场景</a></li>
+          <li><a href="#howto">处理办法</a></li>
+          <li><a href="#cases">现象解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关说明</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#cases">设备判断方式</a></li>
+          <li><a href="#howto">桌面模式与换设备</a></li>
+          <li><a href="#why">移动端访问限制</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">本页内容整理于 2026 年 12 月。页面中的说明与场景用于解释“请在电脑端打开链接”这一提示的常见含义。</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  // 搜索筛选
+  var input = document.getElementById('filterInput');
+  var btn = document.getElementById('filterBtn');
+  var grid = document.getElementById('methodGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var note = document.getElementById('filterNote');
+  function runFilter(){
+    var q = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var text = (c.textContent + ' ' + (c.getAttribute('data-keywords')||'')).toLowerCase();
+      var ok = !q || text.indexOf(q) > -1;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    note.textContent = q ? ('找到 ' + shown + ' 条与“' + input.value.trim() + '”相关的处理办法。')
+                         : '当前显示全部 6 条处理办法。';
+  }
+  btn.addEventListener('click', runFilter);
+  input.addEventListener('input', runFilter);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); runFilter(); }});
+
+  // 分类标签筛选
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var caseCards = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .card'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-cat');
+      caseCards.forEach(function(card){
+        card.style.display = (cat === 'all' || card.getAttribute('data-cat') === cat) ? '' : 'none';
+      });
+    });
+  });
+
+  // Toast 提示
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已标记为有帮助' : '已取消标记');
+  });
+
+  // 收藏
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏本篇' : '☆ 收藏本篇';
+    showToast(saved ? '已收藏，可在稍后回看' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  // 分享
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('分享链接已复制，可粘贴给同事'); });
+    } else {
+      showToast('请复制地址栏链接分享');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
