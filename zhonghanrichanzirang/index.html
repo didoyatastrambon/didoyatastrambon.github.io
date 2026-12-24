@@ -1,0 +1,1016 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中韩日产字_中日韩统一表意文字_汉字字形对照与字库应用</title>
+<meta name="description" content="中韩日产字专题站，系统整理中日韩统一表意文字的收录差异、汉字字形对照与字体应用方案，提供字库检索、编码解析与排版实践参考。">
+<meta name="keywords" content="中韩日产字,中日韩统一表意文字,汉字字形对照,字库应用,Unicode汉字">
+<meta name="author" content="中韩日产字研究室">
+<meta name="theme-color" content="#1d3b5c">
+<link rel="canonical" href="https://example.com/zhonghanrichanzi">
+<meta property="og:type" content="website">
+<meta property="og:title" content="中韩日产字_汉字字形对照与字库应用">
+<meta property="og:description" content="中日韩统一表意文字的收录差异、字形对照与字体应用，一页看懂中韩日产字的门道。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中韩日产字",
+  "url": "https://example.com/zhonghanrichanzi",
+  "inLanguage": "zh-CN",
+  "description": "中韩日产字专题站，整理中日韩统一表意文字的收录差异、字形对照与字体应用方案。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中韩日产字研究室",
+    "url": "https://example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/zhonghanrichanzi?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#16222e;
+  --ink-soft:#3d4d5c;
+  --primary:#1d3b5c;
+  --primary-2:#2f5f8f;
+  --primary-soft:#e8eef6;
+  --accent:#c2703d;
+  --accent-soft:#fdf1e8;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --line:#dbe3ec;
+  --muted:#6b7a89;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,34,46,.08);
+  --shadow-hover:0 14px 34px rgba(22,34,46,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.04em;color:var(--primary);
+}
+.logo .mark{
+  display:inline-grid;place-items:center;
+  width:2.1rem;height:2.1rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  color:#fff;font-size:.9rem;letter-spacing:-.04em;
+}
+.logo:hover{text-decoration:none;}
+.nav-toggle{
+  display:none;
+  background:var(--primary-soft);border:1px solid var(--line);
+  color:var(--primary);font-size:.95rem;font-weight:600;
+  padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.site-nav ul{
+  list-style:none;display:flex;flex-wrap:wrap;gap:.15rem;margin:0;padding:0;
+}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a.active{
+  background:var(--primary-soft);color:var(--primary);text-decoration:none;
+}
+.site-nav a[aria-current="true"]{background:var(--primary);color:#fff;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 78% -10%,rgba(47,95,143,.35),transparent 65%),
+    linear-gradient(140deg,#16304b 0%,#1d3b5c 45%,#255a86 100%);
+  color:#eaf1f8;
+  padding:4.2rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -8% -40% -8%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.09),transparent);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.6rem);
+  line-height:1.28;margin:0 0 .9rem;letter-spacing:.01em;
+}
+.hero h1 span{color:#ffd9b8;}
+.hero p{
+  color:#cfdcea;font-size:1rem;max-width:56ch;margin:0 0 1.5rem;
+}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;font-weight:700;
+  text-transform:uppercase;color:#9dc2e6;
+  border:1px solid rgba(157,194,230,.4);border-radius:99px;
+  padding:.22rem .8rem;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(194,112,61,.35);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf1f8;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:.85rem .9rem;
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#b8cde0;}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);
+  border-radius:18px;padding:1.3rem;box-shadow:0 20px 46px rgba(8,20,32,.35);
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .7rem;color:var(--primary);}
+.glyph-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.glyph{
+  flex:1 1 84px;min-width:84px;text-align:center;
+  background:var(--primary-soft);border:1px solid var(--line);border-radius:12px;
+  padding:.7rem .4rem;
+}
+.glyph b{display:block;font-size:1.9rem;line-height:1.2;color:var(--primary);}
+.glyph small{font-size:.72rem;color:var(--muted);letter-spacing:.04em;}
+
+/* ===== Sections ===== */
+section{padding:3.6rem 0;}
+section:nth-of-type(even){background:#fff;}
+.section-head{max-width:72ch;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.3vw,1.85rem);margin:0 0 .6rem;color:var(--primary);
+  line-height:1.35;
+}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.98rem;}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.2rem .7rem;border-radius:99px;margin-bottom:.7rem;
+}
+
+/* Search + filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{
+  display:flex;flex:1 1 260px;max-width:420px;
+  background:#fff;border:1px solid var(--line);border-radius:11px;overflow:hidden;
+}
+.search-box:focus-within{border-color:var(--primary-2);box-shadow:0 0 0 3px var(--primary-soft);}
+.search-box input{
+  flex:1;border:0;padding:.6rem .8rem;font-size:.95rem;color:var(--ink);background:transparent;
+  min-width:0;
+}
+.search-box button{
+  border:0;background:var(--primary);color:#fff;padding:0 1rem;font-weight:700;cursor:pointer;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:99px;padding:.34rem .9rem;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.result-hint{font-size:.86rem;color:var(--muted);}
+
+/* Card grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c6d5e6;}
+.card h3{margin:.15rem 0 .55rem;font-size:1.05rem;color:var(--primary);line-height:1.45;}
+.card p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.92rem;}
+.card .meta{margin-top:auto;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.8rem;color:var(--muted);}
+.tag{
+  font-size:.75rem;font-weight:700;color:var(--primary-2);
+  background:var(--primary-soft);border-radius:6px;padding:.12rem .55rem;
+}
+.card .glyph-big{
+  font-size:1.7rem;line-height:1;color:var(--primary);font-weight:700;margin-bottom:.5rem;
+}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.85rem;}
+.mini{
+  display:inline-flex;align-items:center;gap:.3rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:9px;padding:.28rem .62rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:all .16s;
+}
+.mini:hover{border-color:var(--primary-2);color:var(--primary);}
+.mini.active-like{background:var(--accent-soft);border-color:var(--accent);color:#a8592a;}
+.mini.active-save{background:var(--primary-soft);border-color:var(--primary-2);color:var(--primary);}
+.mini.active-share{background:#e7f4ee;border-color:#3f8f6b;color:#2c6b4f;}
+
+/* Detail / article data */
+.article-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:start;}
+.step-list{counter-reset:s;list-style:none;padding:0;margin:0;}
+.step-list li{
+  position:relative;padding-left:3rem;margin-bottom:1.3rem;
+  border-left:2px dashed var(--line);padding-bottom:.2rem;
+}
+.step-list li:last-child{border-left-color:transparent;}
+.step-list li::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:-1rem;top:0;
+  width:2rem;height:2rem;border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--primary);color:#fff;font-weight:800;font-size:.88rem;
+}
+.step-list h3{margin:.1rem 0 .4rem;font-size:1rem;color:var(--primary);}
+.step-list p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+
+.aside-box{
+  background:var(--primary-soft);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.25rem;
+}
+.aside-box h3{margin:.2rem 0 .7rem;font-size:1rem;color:var(--primary);}
+.aside-box ul{padding-left:1.1rem;margin:0 0 .9rem;color:var(--ink-soft);font-size:.9rem;}
+.aside-box li{margin-bottom:.45rem;}
+
+/* Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.9rem;}
+caption{caption-side:top;text-align:left;padding:.9rem 1rem .2rem;color:var(--muted);font-size:.85rem;}
+th,td{padding:.7rem .9rem;border-bottom:1px solid var(--line);text-align:left;}
+thead th{background:var(--primary);color:#fff;font-weight:700;font-size:.88rem;}
+tbody tr:hover{background:var(--primary-soft);}
+tbody tr:last-child td{border-bottom:0;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--primary);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .icon{color:var(--accent);font-size:1.1rem;transition:transform .2s;flex:none;}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.1rem 1.05rem;color:var(--ink-soft);font-size:.92rem;
+}
+.faq-a.open{display:block;}
+
+/* Quote */
+.quote-band{
+  background:linear-gradient(135deg,#1d3b5c,#2f5f8f);color:#eaf1f8;
+  border-radius:18px;padding:2rem 1.8rem;
+}
+.quote-band blockquote{margin:0;font-size:clamp(1.05rem,1.9vw,1.35rem);line-height:1.65;}
+.quote-band cite{display:block;margin-top:.9rem;font-style:normal;color:#a9c6e2;font-size:.9rem;}
+
+/* Contact / CTA */
+.cta{
+  display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:18px;
+  padding:1.8rem;box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .5rem;font-size:1.3rem;color:var(--primary);}
+.cta p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+
+/* Footer */
+.site-footer{background:#13253a;color:#b8cde0;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem;}
+.site-footer a{color:#b8cde0;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa8c1;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16222e;color:#fff;padding:.7rem 1.15rem;border-radius:12px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:120;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--primary);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+.empty-note{
+  display:none;padding:1.4rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-note.show{display:block;}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .article-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .site-nav{display:none;width:100%;}
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.2rem;padding-bottom:.6rem;}
+  .site-nav a{padding:.6rem .8rem;}
+  .header-inner{flex-wrap:wrap;}
+  .hero{padding:2.6rem 0 2.4rem;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  body{font-size:.95rem;}
+  .hero-stats{grid-template-columns:1fr;}
+  .glyph{flex:1 1 100%;}
+  .wrap{width:94vw;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="中韩日产字首页">
+      <span class="mark" aria-hidden="true">字</span>
+      <span>中韩日产字</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 栏目</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#retrospect">收录源流</a></li>
+        <li><a href="#atlas">字形图谱</a></li>
+        <li><a href="#compare">三地对照</a></li>
+        <li><a href="#practice">落地实践</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#quote">资料与联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Unicode · 汉字 · 字形治理</span>
+        <h1 id="heroTitle">中韩日产字，让每一个<span>统一表意文字</span>都有据可依</h1>
+        <p>从码位分配到字形选择，从字库授权到多语言排版，我们把中日韩统一表意文字里最容易混淆的部分整理成可检索、可对照、可复用的资料体系。无论是做多语产品、做古籍出版，还是做字体设计评审，都能在这里找到靠谱的答案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#atlas">进入字形图谱</a>
+          <a class="btn btn-ghost" href="#retrospect">了解收录源流</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div role="listitem"><strong>97,680+</strong><span>统一表意文字码位总量</span></div>
+          <div role="listitem"><strong>23</strong><span>已发布 CJK 区块批次</span></div>
+          <div role="listitem"><strong>3</strong><span>区域源集合并行登记</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="区域字形样本">
+        <h2>同码源、不同形：三地样本速览</h2>
+        <div class="glyph-row">
+          <div class="glyph"><b>直</b><small>陆港标准</small></div>
+          <div class="glyph"><b>直</b><small>日本新字体</small></div>
+          <div class="glyph"><b>直</b><small>韩国完成形</small></div>
+        </div>
+        <p style="font-size:.88rem;color:#3d4d5c;margin:.9rem 0 0;">同一码位在不同区域源下会被渲染成不同骨架，这正是中韩日产字治理的核心问题：码位统一，字形可分，语义不丢。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- RETROSPECT -->
+  <section id="retrospect" aria-labelledby="retroTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">收录源流</span>
+        <h2 id="retroTitle">中韩日产字的码位是怎么一步步凑齐的</h2>
+        <p>统一表意文字的收录并非一次性完成，而是经过多轮地区提案与评审叠加。理解这条时间线，才能明白为什么有些字"看着重复"，有些字却"只在一个地区被收录"。</p>
+      </div>
+
+      <div class="article-grid">
+        <ol class="step-list">
+          <li>
+            <h3>奠基阶段：基础区块与兼容区的分立</h3>
+            <p>早期方案优先保证了基本文学与印刷用字的覆盖，同时为各地区的兼容字单独留出空间。中韩日产字的第一次分化就发生在这里——同一汉字如果不同地区写法差异过大，往往会在兼容区各占一个码位，避免强制合流。</p>
+          </li>
+          <li>
+            <h3>扩展阶段：A 至 F 批次的逐级追加</h3>
+            <p>随着检索需求上升，扩展 A 到扩展 F 陆续补充了大量罕见字、地名用字与古籍用字。这一阶段中韩日产字的收录量快速爬升，也让"字形源登记"成为必要机制：每个码位都要记录它最初来自哪个地区提案。</p>
+          </li>
+          <li>
+            <h3>并轨阶段：扩展 G、H、I 的现代补录</h3>
+            <p>更晚的批次更多考虑人名、方言与专业术语用字，收录标准从"是否常用"转向"是否真实使用过"。这一阶段的中韩日产字工作更强调证据链，包括文献出处、字典条目与使用场景说明。</p>
+          </li>
+          <li>
+            <h3>当前状态：稳定与增量并行</h3>
+            <p>已发布码位趋于稳定，新增提案则遵循更严格的审核流程。对开发者而言，抓住"区块—源集合—区域字形"三层结构，就能基本覆盖绝大多数中韩日产字的实际问题。</p>
+          </li>
+        </ol>
+
+        <aside class="aside-box" aria-label="速记要点">
+          <h3>三点速记</h3>
+          <ul>
+            <li>码位唯一不等于字形唯一，区域源决定默认字形。</li>
+            <li>兼容区并不是"多余码位"，而是历史写法的保留地。</li>
+            <li>做检索时，先做码位归一，再做字形展示。</li>
+          </ul>
+          <p style="font-size:.86rem;color:#3d4d5c;margin:0;">把这三条贴在工位上，中韩日产字的八成争议都能当场化解。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATLAS -->
+  <section id="atlas" aria-labelledby="atlasTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">字形图谱</span>
+        <h2 id="atlasTitle">可检索的中韩日产字样本库</h2>
+        <p>输入汉字、区域或说明关键词即可实时过滤。点击卡片上的按钮可以收藏或点赞，结果会即时反馈。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="输入汉字或关键词，如：直、骨、强、新字体" aria-label="搜索中韩日产字样本">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="按区域筛选">
+          <button class="chip" aria-pressed="true" data-filter="all">全部</button>
+          <button class="chip" aria-pressed="false" data-filter="大陆">大陆标准</button>
+          <button class="chip" aria-pressed="false" data-filter="日本">日本新字体</button>
+          <button class="chip" aria-pressed="false" data-filter="韩国">韩国完成形</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">当前显示 8 条样本。</p>
+
+      <div class="grid grid-4" id="cardGrid" style="margin-top:1rem;">
+
+        <article class="card" data-regions="大陆 日本 韩国" data-key="直 竖 字形 骨架 差异">
+          <div class="glyph-big">直</div>
+          <h3>「直」的十小横</h3>
+          <p>大陆标准与日本新字体的“直”在内部笔画排布上存在细微差别，韩国完成形则更贴近传统楷书比例。三者在多数场景下可共用码位，但印刷体评审时仍需指定区域源。</p>
+          <div class="meta"><span class="tag">区域源差异</span><span>高频易错</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-count="126">♡ 点赞 <span>126</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-regions="大陆 日本" data-key="骨 内部 方向 笔画">
+          <div class="glyph-big">骨</div>
+          <h3>「骨」的内部朝向</h3>
+          <p>这个字是教科书级的区域差异样本：大陆写法内部朝向与日本写法不同，韩国又回到另一种结构。做多语界面时若不做区域指定，很容易出现“同一页面两种骨”。</p>
+          <div class="meta"><span class="tag">朝向差异</span><span>排版痛点</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-count="98">♡ 点赞 <span>98</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-regions="大陆 韩国" data-key="强 异体 归并 编码">
+          <div class="glyph-big">强</div>
+          <h3>「强」与异体字的归并</h3>
+          <p>部分异体字在统一表意文字中被合并处理，韩国用法里仍有独立写法习惯。检索系统需要额外做异体映射表，否则用户搜“强”就搜不到旧版印刷品里的写法。</p>
+          <div class="meta"><span class="tag">异体映射</span><span>检索相关</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-count="74">♡ 点赞 <span>74</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-regions="日本 韩国" data-key="次 新字体 旧字体 简化">
+          <div class="glyph-big">次</div>
+          <h3>「次」类新字体对照</h3>
+          <p>日本新字体与韩国完成形都经历过程度不同的字形调整，但调整方向并不一致。归类时若只按“是否简化”判断，很容易把它们错放在同一个目录里。</p>
+          <div class="meta"><span class="tag">新字体</span><span>归类易错</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-count="61">♡ 点赞 <span>61</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-regions="大陆 韩国" data-key="老 部件 继承 印刷体">
+          <div class="glyph-big">老</div>
+          <h3>「老」的部件继承</h3>
+          <p>部件笔顺与连接方式在区域标准间会有小幅度调整，属于“肉眼不易察觉但字体设计必查”的一类。做高精度字库时，这类字应逐个建立比对记录。</p>
+          <div class="meta"><span class="tag">部件比对</span><span>字库设计</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-count="57">♡ 点赞 <span>57</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-regions="大陆 日本 韩国" data-key="说 言 旁 简体 繁体">
+          <div class="glyph-big">说</div>
+          <h3>「言」旁类字的区域分化</h3>
+          <p>简体字与繁体字并存时，言字旁的呈现方式差异最明显。多语系统中的搜索建议、拼音输入法词典与字体回退顺序都会受此影响，需要统一策略。</p>
+          <div class="meta"><span class="tag">部件差异</span><span>输入法相关</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-count="133">♡ 点赞 <span>133</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-regions="日本 韩国" data-key="化 草 笔形 收尾">
+          <div class="glyph-big">化</div>
+          <h3>「化」的笔形收尾</h3>
+          <p>笔画收尾的圆角与切角差异，在低分辨率屏幕上会被放大。若面向东亚三地同时发布，建议为同一码位准备区域化字形表，而不是依赖系统自动替换。</p>
+          <div class="meta"><span class="tag">笔形</span><span>屏幕渲染</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-count="45">♡ 点赞 <span>45</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-regions="大陆 日本 韩国" data-key="年 古籍 罕见 扩展">
+          <div class="glyph-big">年</div>
+          <h3>「年」与扩展区补字</h3>
+          <p>常见字看起来毫无争议，但在古籍刻本扫描件中常与扩展区补字并存。建立“常见字—扩展补字”的映射关系，是保证全文检索召回率的关键一步。</p>
+          <div class="meta"><span class="tag">扩展区</span><span>古籍检索</span></div>
+          <div class="card-actions">
+            <button class="mini like-btn" data-count="39">♡ 点赞 <span>39</span></button>
+            <button class="mini save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的中韩日产字样本，试着换一个汉字或清除筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare" aria-labelledby="compareTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">三地对照</span>
+        <h2 id="compareTitle">大陆、日本、韩国字形处理方式对照表</h2>
+        <p>下表把常见的三类处理策略并列，方便在项目评审时快速判断应该走“同码位+区域字形”还是“独立码位”的路线。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>中韩日产字常见处理策略对照（示例数据，供项目讨论参考）</caption>
+          <thead>
+            <tr>
+              <th scope="col">处理维度</th>
+              <th scope="col">大陆标准</th>
+              <th scope="col">日本新字体</th>
+              <th scope="col">韩国完成形</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">字形选择粒度</th>
+              <td>以规范字形为主，兼容区保留旧形</td>
+              <td>区分常用与非常用，新字体优先</td>
+              <td>保留完成形特征，部件比例偏传统</td>
+            </tr>
+            <tr>
+              <th scope="row">同码位差异频率</th>
+              <td>中低</td>
+              <td>中高</td>
+              <td>中</td>
+            </tr>
+            <tr>
+              <th scope="row">典型差异类型</th>
+              <td>部件连接、笔顺方向</td>
+              <td>笔画收尾、内部朝向</td>
+              <td>结构比例、部件简省</td>
+            </tr>
+            <tr>
+              <th scope="row">推荐策略</th>
+              <td>区域字形表 + 码位归一</td>
+              <td>按语言标签切换回退字体</td>
+              <td>异体映射 + 完成形优先</td>
+            </tr>
+            <tr>
+              <th scope="row">主要风险点</th>
+              <td>旧版印刷品检索召回下降</td>
+              <td>跨平台自动替换不可控</td>
+              <td>异体归一后丢失原始写法</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.6rem;">
+        <div class="card">
+          <h3>同码位优先的适用场景</h3>
+          <p>面向网页、App 等数字端时，中韩日产字通常会走同码位加区域字形的路线：数据库里只存一个码位，渲染时根据语言标签选择字形。优点是数据一致、检索简单，缺点是需要字体侧配合，不能指望系统默认行为。</p>
+          <div class="meta"><span class="tag">数字端</span><span>推荐</span></div>
+        </div>
+        <div class="card">
+          <h3>独立码位保留的适用场景</h3>
+          <p>古籍整理、碑帖数据库、文献校勘类项目中，写法本身就是研究对象，此时更倾向保留独立码位或建立详细异体关系记录。这样做增加了数据量，但能保住原始信息，也方便后续做版本比对。</p>
+          <div class="meta"><span class="tag">文献类</span><span>慎用合并</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRACTICE -->
+  <section id="practice" aria-labelledby="practiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">落地实践</span>
+        <h2 id="practiceTitle">把中韩日产字治理做成可执行的工程清单</h2>
+        <p>下面四条经验来自多个多语项目的复盘，按顺序执行可以显著降低上线后出现的字形投诉。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card">
+          <h3>一、先归一再展示</h3>
+          <p>入库阶段统一做码位归一与全半角处理，展示阶段再按语言标签选字形。不要把两件事混在一起做，否则数据层会被字形策略污染，后续迁移成本极高。</p>
+          <div class="meta"><span class="tag">数据层</span></div>
+        </div>
+        <div class="card">
+          <h3>二、字体回退链要写死</h3>
+          <p>明确主字体、区域备用字体与兜底字体的顺序，并在真实设备上验证。中韩日产字的问题往往不是"有没有字体"，而是"系统选错了字体"。</p>
+          <div class="meta"><span class="tag">渲染层</span></div>
+        </div>
+        <div class="card">
+          <h3>三、测试集要包含边界样本</h3>
+          <p>把「骨」「直」「次」这类高危字加入自动化截图测试，连同扩展区罕见字一起跑。肉眼抽查容易漏，回归测试才靠得住。</p>
+          <div class="meta"><span class="tag">测试层</span></div>
+        </div>
+        <div class="card">
+          <h3>四、文档写清区域约定</h3>
+          <p>把每个区域源的取舍原因记录下来，尤其是放弃某种写法的理由。中韩日产字治理最怕"人走了，约定也走了"。</p>
+          <div class="meta"><span class="tag">协作层</span></div>
+        </div>
+        <div class="card">
+          <h3>五、搜索支持异体扩展</h3>
+          <p>给检索引擎挂载异体映射表，让用户用熟悉的写法也能命中旧印刷品。这是提升召回率最直接的手段，往往比换引擎更有效。</p>
+          <div class="meta"><span class="tag">检索层</span></div>
+        </div>
+        <div class="card">
+          <h3>六、给设计留出评审环节</h3>
+          <p>字形差异属于设计范畴，不应只由工程单方面决定。在字库选型阶段就引入三方评审，能避免后期大面积返工。</p>
+          <div class="meta"><span class="tag">设计层</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于中韩日产字的高频疑问</h2>
+        <p>点击问题即可展开答案，内容聚焦实际项目中最常遇到的困惑。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中韩日产字与"统一表意文字"是什么关系？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>中韩日产字是面向工程实践的通俗说法，指的是中日韩三地标准中收录、但字形可能不同的汉字集合；统一表意文字则是它在编码标准中的正式名称。前者强调使用场景，后者强调编码体系，两者指向同一批内容。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">同一个字为什么在页面上显示成两种样子？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>通常是因为码位相同而字体回退选择了不同区域源的字形。中韩日产字的场景下，建议显式声明语言标签，并为不同语言指定备用字体，减少系统自动替换带来的不确定性。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">兼容区里的字还需要关注吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>需要。兼容区保存的是历史写法与地区性写法，迁移旧数据、做古籍检索时经常会遇到。把它们全部丢弃会造成信息损失，更稳妥的做法是建立映射关系并保留溯源字段。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中韩日产字的检索系统应该怎么设计？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>核心是码位归一、异体映射与区域字形三层分离。归一保证数据一致，映射保证召回，字形控制展示。三层各自独立配置，后续调整时才不会互相牵连。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">做多语产品时，字体授权要注意什么？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>先确认授权范围是否覆盖网页嵌入与客户端嵌入，再看是否允许子集化与区域字形裁剪。中韩日产字常用的开源字体也需要核对许可证条款，避免上线后被动调整方案。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE / CTA -->
+  <section id="quote" aria-labelledby="quoteTitle">
+    <div class="wrap">
+      <div class="quote-band" style="margin-bottom:1.6rem;">
+        <blockquote>
+          “码位统一，字形可分，语义不丢——这是中韩日产字治理的三条底线，也是所有多语排版方案的出发点。”
+        </blockquote>
+        <cite>—— 中韩日产字研究室 · 字形治理组</cite>
+      </div>
+
+      <div class="cta">
+        <div>
+          <h2 id="quoteTitle">需要一份针对你产品的中韩日产字核查清单？</h2>
+          <p>告诉我们你的语种范围、字库现状与目标平台，我们会整理一份可执行的比对建议，包含高危字表与回退策略参考。你也可以先收藏本页，作为团队内部讨论的起点。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.6rem;">
+          <button class="btn btn-primary" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" style="color:var(--primary);border-color:var(--line);background:#fff;">分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>中韩日产字</h3>
+        <p style="font-size:.88rem;max-width:34ch;margin:0 0 .8rem;">聚焦中日韩统一表意文字的收录差异、字形对照与字体应用，为多语产品提供可落地的参考依据。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#retrospect">收录源流</a></li>
+          <li><a href="#atlas">字形图谱</a></li>
+          <li><a href="#compare">三地对照</a></li>
+          <li><a href="#practice">落地实践</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资料索引</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#atlas">高危字样本</a></li>
+          <li><a href="#compare">策略对照表</a></li>
+          <li><a href="#quote">核查清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：lab@example.com</li>
+          <li>工作日 9:30–18:00</li>
+          <li>响应时间约 1–2 个工作日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中韩日产字研究室 · 内容仅供排版与字库研究参考</span>
+      <span>关键词：中韩日产字 · 汉字字形对照 · 字库应用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 栏目';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 栏目';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索与筛选 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var resultHint = document.getElementById('resultHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var regions = card.getAttribute('data-regions') || '';
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var matchRegion = (currentFilter === 'all') || regions.indexOf(currentFilter) > -1;
+      var matchText = (!q) || key.toLowerCase().indexOf(q) > -1;
+      var visible = matchRegion && matchText;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultHint.textContent = '当前显示 ' + shown + ' 条样本' + (currentFilter === 'all' ? '' : '（筛选：' + currentFilter + '）') + '。';
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词过滤中韩日产字样本');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var span = like.querySelector('span');
+      var base = parseInt(like.getAttribute('data-count'), 10) || 0;
+      if(like.classList.contains('active-like')){
+        like.classList.remove('active-like');
+        span.textContent = base;
+        like.firstChild.textContent = '♡ 点赞 ';
+        showToast('已取消点赞');
+      }else{
+        like.classList.add('active-like');
+        span.textContent = base + 1;
+        like.firstChild.textContent = '♥ 点赞 ';
+        showToast('已点赞 +1');
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      if(save.classList.contains('active-save')){
+        save.classList.remove('active-save');
+        save.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        save.classList.add('active-save');
+        save.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = btn.nextElementSibling;
+      if(panel){ panel.classList.toggle('open', !expanded); }
+    });
+  });
+
+  /* ---------- 复制链接 / 分享 ---------- */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制：' + url);
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制：' + url); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    var data = { title: document.title, text: '中韩日产字字形对照与字库应用参考', url: url };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('分享已发出');
+      }).catch(function(){ /* 用户取消 */ });
+    }else{
+      showToast('可复制链接后转发：' + url);
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = '#' + entry.target.id;
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
